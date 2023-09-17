@@ -13,7 +13,7 @@ Então foi decidido que seguiremos um padrão de commits para evitar futuros pro
 Para cada tarefa criada no Jira haverá uma branch especifica : 
 
 [SIGLA-DO-PROJETO]-[NUMERO-DA-TAREFA]--[RESUMO-DA-TAREFA]
-SDCPS-666--criar-wiki
+SDCPS-666-criar-wiki
 
 ## FAQ
 
@@ -21,7 +21,7 @@ SDCPS-666--criar-wiki
 ### MaS e sE eU pReCiSaR do CoDiGo dE fUlAnO ??
 
 basta pedir para o fulano fazer um merge request para a sprint atual e vc fazer um `git rebase` na sua tarefa
-exemplo, estou na **SDCPS-666--criar-wiki** e preciso do código do fulano que está na **SDCPS-420--achar-o-sentido-da-vida** , peça para fulano fazer um _merge request_ para _sprint _ atual e depois usar o comando `git rebase`, assim sua branch se atualizará com o mais recente da sprint atual
+exemplo, estou na **SDCPS-666-criar-wiki** e preciso do código do fulano que está na **SDCPS-420-achar-o-sentido-da-vida** , peça para fulano fazer um _merge request_ para _sprint _ atual e depois usar o comando `git rebase`, assim sua branch se atualizará com o mais recente da sprint atual
 
 ### pQ eU nÃo cOnSiGo cRiAr BrAnCh nO gItHuB ? 
 
